@@ -64,7 +64,7 @@ async function createExampleReporter () {
 }
 
 function testExample () {
-    return spawn('npm install --legacy-peer-deps && npx --no-install gulp generateTestData && npx --no-install gulp test', {
+    return spawn('npm install --ignore-scripts --legacy-peer-deps && npx --no-install gulp generateTestData && npx --no-install gulp test', {
         cwd:   path.join(__dirname, 'test/temp'),
         stdio: 'inherit',
         shell: true
